@@ -1,0 +1,38 @@
+# Uploads changed files in public_html/ to 20i whenever main changes.
+# It stays switched off until the repo variable DEPLOY_ENABLED is "true"
+# and the FTP secrets below are added (Settings > Secrets and variables > Actions).
+name: Deploy to 20i
+
+on:
+  push:
+    branches: [main]
+    paths: ["public_html/**"]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-20i
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: vars.DEPLOY_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Upload changed files over FTPS
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./public_html/
+          server-dir: ${{ vars.FTP_SERVER_DIR || '/public_html/' }}
+          # Never touch server-only files.
+          exclude: |
+            **/.git*
+            **/.git*/**
+            config.php
+            submissions/**
+            .ftp-deploy-sync-state.json
