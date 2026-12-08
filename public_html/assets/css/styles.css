@@ -902,8 +902,8 @@ footer {
 /* 2026-12 MailerLite signup panel, left of the book list on the homepage */
 .home-split {
   display: grid;
-  grid-template-columns: minmax(260px, 320px) 1fr;
-  gap: 3rem;
+  grid-template-columns: 360px 1fr;
+  gap: 2.5rem;
   align-items: start;
 }
 .signup-panel {
@@ -938,6 +938,34 @@ footer {
   margin-bottom: 1rem;
 }
 .signup-panel .ml-embedded { min-height: 120px; }
+/* Fit the MailerLite form to the dark panel (its own title is replaced by ours) */
+.signup-panel .ml-form-embedContainer .ml-form-embedWrapper.embedForm {
+  background: transparent !important;
+  max-width: 100% !important;
+  width: 100% !important;
+}
+.signup-panel .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody {
+  padding: 0 !important;
+}
+.signup-panel .ml-form-embedBodyDefault > .ml-form-embedContent { display: none !important; }
+.signup-panel .ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent h4,
+.signup-panel .ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p {
+  color: var(--paper) !important;
+}
+.signup-panel .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedSubmit button.primary {
+  background-color: var(--brand) !important;
+  border-color: var(--brand) !important;
+  color: var(--ink) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase;
+}
+.signup-panel .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedSubmit button.primary:hover {
+  background-color: var(--brand-soft) !important;
+}
+/* Book rows beside the panel: buttons drop under the text */
+.home-split .book-row { grid-template-columns: 130px 1fr; gap: 1.4rem; }
+.home-split .book-cta { grid-column: 2; justify-content: flex-start; }
 .signup-privacy { font-size: 0.78rem; color: var(--fog); margin-top: 0.8rem; }
 .signup-privacy a { text-decoration: underline; }
 @media (max-width: 900px) {
