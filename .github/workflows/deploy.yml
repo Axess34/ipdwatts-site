@@ -1,6 +1,6 @@
 # Uploads changed files in public_html/ to 20i whenever main changes.
 # It stays switched off until the repo variable DEPLOY_ENABLED is "true"
-# and the FTP secrets below are added (Settings > Secrets and variables > Actions).
+# and the secrets below (20i FTP details) are added (Settings > Secrets and variables > Actions).
 name: Deploy to 20i
 
 on:
@@ -23,9 +23,9 @@ jobs:
       - name: Upload changed files over FTPS
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
+          server: ${{ secrets.SFTP_HOST }}
+          username: ${{ secrets.SFTP_USER }}
+          password: ${{ secrets.SFTP_PASSWORD }}
           protocol: ftps
           local-dir: ./public_html/
           server-dir: ${{ vars.FTP_SERVER_DIR || '/public_html/' }}
