@@ -543,7 +543,8 @@ img { display: block; max-width: 100%; height: auto; }
   max-width: 860px;
   margin: 0 auto 4rem;
 }
-.people-grid h3 {
+.people-grid h3,
+.people-grid .people-role {
   font-size: 0.72rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -661,7 +662,8 @@ img { display: block; max-width: 100%; height: auto; }
   text-transform: uppercase;
   color: var(--brand-soft);
 }
-.news-card h3 {
+.news-card h3,
+.news-card h2 {
   font-family: var(--font-brand);
   font-size: 2rem;
   letter-spacing: 0.04em;
@@ -884,4 +886,15 @@ footer {
     background: none;
     border: 0;
   }
+}
+
+/* 2026-12 SEO pass: visible text part of the homepage H1 */
+.hero-brand-tagline {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--brand-soft);
+  margin-top: 0.6rem;
 }
