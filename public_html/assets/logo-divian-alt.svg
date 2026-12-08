@@ -1,0 +1,16 @@
+<svg width="680" height="820" viewBox="0 0 680 820" xmlns="http://www.w3.org/2000/svg">
+<rect width="680" height="820" fill="#0F1B2D"/>
+
+<!-- pencil-line rounded box around monogram, no fill -->
+<rect x="170" y="130" width="320" height="320" rx="28" ry="28" fill="none" stroke="#C9A227" stroke-width="2.5"/>
+
+<g>
+  <text x="290" y="327" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="230" fill="#F2E9D8" text-anchor="middle">D</text>
+  <text x="385" y="422" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="230" fill="#C9A227" text-anchor="middle">P</text>
+</g>
+
+<line x1="240" y1="500" x2="440" y2="500" stroke="#F2E9D8" stroke-width="1.5"/>
+<text x="340" y="555" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="46" letter-spacing="10" fill="#F2E9D8" text-anchor="middle">DIVIAN PRESS</text>
+<text x="340" y="595" font-family="Helvetica, Arial, sans-serif" font-weight="400" font-size="18" letter-spacing="8" fill="#C9A227" text-anchor="middle">PUBLISHING</text>
+
+</svg>

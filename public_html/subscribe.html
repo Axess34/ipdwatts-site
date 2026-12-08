@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="/assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <title>Subscribe | I.P.D. Watts</title>
+  <meta name="description" content="Subscribe for I.P.D. Watts news — new thrillers, events, updates and signed-book giveaways." />
+  <link rel="canonical" href="https://ipdwatts.com/subscribe/" />
+  <meta name="robots" content="index, follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20260927" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="noise" aria-hidden="true"></div>
+  <nav class="nav">
+    <a class="nav-brand" href="/">
+      <img src="/assets/logo-ipd-watts-header.png" alt="I.P.D. Watts" width="465" height="84" />
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <div class="nav-links">
+      <a href="/books/">Books</a>
+      <a href="/blog/">Blog</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a href="/subscribe/">Subscribe</a>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="page-hero-bg" aria-hidden="true"></div>
+    <div>
+      <h1>SUBSCRIBE</h1>
+      <p>Reader news, straight from the desk.</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="subscribe-block" style="min-height: 48vh; border-top: 0;">
+      <h2>Subscribe</h2>
+      <p>Be the first to hear about brand new thrillers, events, updates and the chance to win signed books.</p>
+      <p class="form-error" id="form-error" hidden></p>
+      <form class="form" name="subscribe" method="POST" action="/send.php" style="text-align:left; margin: 0 auto 1.25rem;">
+        <input type="hidden" name="form" value="subscribe" />
+        <p class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off" /></label></p>
+        <label for="sub-name">Name</label>
+        <input id="sub-name" name="name" type="text" required autocomplete="given-name" placeholder="Name" />
+        <label for="sub-surname">Surname</label>
+        <input id="sub-surname" name="surname" type="text" required autocomplete="family-name" placeholder="Surname" />
+        <label for="sub-email">Email</label>
+        <input id="sub-email" name="email" type="email" required autocomplete="email" placeholder="Your email" />
+        <button class="btn btn-primary" type="submit">Sign up</button>
+      </form>
+      <p class="privacy-link">We respect your <a href="/privacy/">privacy</a>.</p>
+      <div class="social-row">
+        <a href="https://www.facebook.com/ipdwatts" rel="noopener noreferrer" target="_blank">Facebook</a>
+        <a href="https://www.instagram.com/ipdwattsauthor/" rel="noopener noreferrer" target="_blank">Instagram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-author">
+        <a class="footer-brand" href="/">
+          <img src="/assets/logo-ipd-watts-header.png" alt="I.P.D. Watts" width="465" height="84" />
+        </a>
+        <p>Official author · Thriller novels</p>
+      </div>
+      <p class="footer-copy">© I.P.D. Watts 2026 · <a href="/faq/">FAQ</a> · A Matter of Time · See Me Hear Me</p>
+      <a class="footer-publisher" href="/contact/">
+        <img src="/assets/logo-divian-press.png" alt="Divian Press Publishing" width="504" height="539" />
+      </a>
+    </div>
+  </footer>
+  <script src="/assets/js/site.js"></script>
+</body>
+</html>

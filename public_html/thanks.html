@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="/assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <title>Thank you | I.P.D. Watts</title>
+  <link rel="canonical" href="https://ipdwatts.com/thanks/" />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20260912" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="noise" aria-hidden="true"></div>
+  <nav class="nav">
+    <a class="nav-brand" href="/">
+      <img src="/assets/logo-ipd-watts-header.png" alt="I.P.D. Watts" width="465" height="84" />
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <div class="nav-links">
+      <a href="/books/">Books</a>
+      <a href="/blog/">Blog</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a href="/subscribe/">Subscribe</a>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="page-hero-bg" aria-hidden="true"></div>
+    <div>
+      <h1>THANK YOU</h1>
+      <p id="thanks-line">Your message is on its way.</p>
+    </div>
+  </header>
+
+  <main id="main" class="wrap prose" style="text-align:center">
+    <p id="thanks-body">We’ll get back to you as soon as we can.</p>
+    <p style="margin-top:1.5rem">
+      <a class="btn btn-primary" href="/">Back to home</a>
+    </p>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-author">
+        <a class="footer-brand" href="/">
+          <img src="/assets/logo-ipd-watts-header.png" alt="I.P.D. Watts" width="465" height="84" />
+        </a>
+        <p>Official author · Thriller novels</p>
+      </div>
+      <p class="footer-copy">© I.P.D. Watts 2026 · <a href="/faq/">FAQ</a> · A Matter of Time · See Me Hear Me</p>
+      <a class="footer-publisher" href="/contact/">
+        <img src="/assets/logo-divian-press.png" alt="Divian Press Publishing" width="504" height="539" />
+      </a>
+    </div>
+  </footer>
+  <script src="/assets/js/site.js"></script>
+  <script>
+    var type = new URLSearchParams(location.search).get("type");
+    if (type === "subscribe") {
+      document.getElementById("thanks-line").textContent = "You’re on the list.";
+      document.getElementById("thanks-body").textContent = "You’ll be first to hear about new thrillers, events and updates.";
+    }
+  </script>
+</body>
+</html>

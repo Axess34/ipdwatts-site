@@ -1,0 +1,33 @@
+# SiteGround-safe pretty URLs. Upload this next to index.html (site root).
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Old WordPress paths
+  RewriteRule ^privacy-policy/?$ /privacy/ [R=301,L]
+  RewriteRule ^a-matter-of-time/?$ /books/a-matter-of-time/ [R=301,L]
+  RewriteRule ^see-me-hear-me/?$ /books/see-me-hear-me/ [R=301,L]
+
+  # /about/ and /about → about.html
+  RewriteRule ^about/?$ about.html [L]
+  RewriteRule ^blog/?$ blog.html [L]
+  RewriteRule ^contact/?$ contact.html [L]
+  RewriteRule ^subscribe/?$ subscribe.html [L]
+  RewriteRule ^privacy/?$ privacy.html [L]
+  RewriteRule ^thanks/?$ thanks.html [L]
+  RewriteRule ^faq/?$ faq.html [L]
+  RewriteRule ^books/a-matter-of-time/?$ books/a-matter-of-time.html [L]
+  RewriteRule ^books/see-me-hear-me/?$ books/see-me-hear-me.html [L]
+</IfModule>
+
+<Files "config.php">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Deny from all
+  </IfModule>
+</Files>

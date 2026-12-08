@@ -1,0 +1,6 @@
+# Server-only files: never commit
+public_html/config.php
+public_html/submissions/*
+!public_html/submissions/.htaccess
+!public_html/submissions/.gitkeep
+.DS_Store

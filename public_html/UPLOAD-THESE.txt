@@ -1,0 +1,21 @@
+Overwrite these on the live site (public_html). Keep the folder names.
+
+INTO public_html/
+  index.html
+  about.html
+  blog.html
+  books.html
+  contact.html
+  privacy.html
+  subscribe.html
+  thanks.html
+
+INTO public_html/assets/
+  logo-ipd-watts.png
+  logo-ipd-watts-header.png
+
+INTO public_html/books/
+  a-matter-of-time.html
+  see-me-hear-me.html
+
+Overwrite the existing files. Do not nest them in a new folder.
