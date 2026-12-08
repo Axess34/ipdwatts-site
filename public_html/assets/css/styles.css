@@ -898,3 +898,49 @@ footer {
   color: var(--brand-soft);
   margin-top: 0.6rem;
 }
+
+/* 2026-12 MailerLite signup panel, left of the book list on the homepage */
+.home-split {
+  display: grid;
+  grid-template-columns: minmax(260px, 320px) 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+.signup-panel {
+  position: sticky;
+  top: 6rem;
+  margin-top: 2rem;
+  padding: 1.6rem 1.4rem;
+  background: #11171d;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--brand);
+  border-radius: 4px;
+}
+.signup-kicker {
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--brand-soft);
+  margin-bottom: 0.4rem;
+}
+.signup-title {
+  font-family: var(--font-brand);
+  font-size: 1.9rem;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 0.6rem;
+}
+.signup-lead {
+  font-family: var(--font-serif);
+  font-size: 0.92rem;
+  color: var(--paper-dim);
+  margin-bottom: 1rem;
+}
+.signup-panel .ml-embedded { min-height: 120px; }
+.signup-privacy { font-size: 0.78rem; color: var(--fog); margin-top: 0.8rem; }
+.signup-privacy a { text-decoration: underline; }
+@media (max-width: 900px) {
+  .home-split { grid-template-columns: 1fr; gap: 1rem; }
+  .signup-panel { position: static; margin-top: 0; }
+}
