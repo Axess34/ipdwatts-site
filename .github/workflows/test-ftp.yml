@@ -17,6 +17,15 @@ jobs:
           LFTP_PASSWORD: ${{ secrets.SFTP_PASSWORD }}
         run: |
           test -n "$FTP_HOST" || { echo "SFTP_HOST secret is empty"; exit 1; }
+          # Shape checks only (no values printed)
+          for v in FTP_HOST FTP_USER LFTP_PASSWORD; do
+            val="${!v}"
+            ws=no; [[ "$val" =~ ^[[:space:]] || "$val" =~ [[:space:]]$ ]] && ws=YES
+            echo "$v: length ${#val}, leading/trailing space or newline: $ws"
+          done
+          [[ "$FTP_USER" == *@* ]] && echo "FTP_USER contains @ (it looks like an email address)"
+          [[ "$FTP_HOST" == *://* ]] && echo "FTP_HOST includes a protocol prefix such as ftp://"
+          echo "Runner IP: $(curl -s https://api.ipify.org)"
           lftp --env-password -u "$FTP_USER" "$FTP_HOST" -e "
             set ftp:ssl-force true;
             set ftp:ssl-protect-data true;
