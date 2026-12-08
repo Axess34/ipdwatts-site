@@ -952,7 +952,8 @@ footer {
 .signup-panel .ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p {
   color: var(--paper) !important;
 }
-.signup-panel .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedSubmit button.primary {
+.signup-panel .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedSubmit button.primary,
+.signup-panel #mlb2-49657214.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedSubmit button.primary {
   background-color: var(--brand) !important;
   border-color: var(--brand) !important;
   color: var(--ink) !important;
@@ -960,7 +961,8 @@ footer {
   letter-spacing: 0.08em !important;
   text-transform: uppercase;
 }
-.signup-panel .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedSubmit button.primary:hover {
+.signup-panel .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedSubmit button.primary:hover,
+.signup-panel #mlb2-49657214.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedSubmit button.primary:hover {
   background-color: var(--brand-soft) !important;
 }
 /* Book rows beside the panel: buttons drop under the text */
