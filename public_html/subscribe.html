@@ -13,7 +13,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261208" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261209" />
+  <!-- MailerLite Universal -->
+  <script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2838636');
+  </script>
+  <!-- End MailerLite Universal -->
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -44,18 +53,10 @@
     <section class="subscribe-block" style="min-height: 48vh; border-top: 0;">
       <h2>Subscribe</h2>
       <p>Be the first to hear about brand new thrillers, events, updates and the chance to win signed books.</p>
-      <p class="form-error" id="form-error" hidden></p>
-      <form class="form" name="subscribe" method="POST" action="/send.php" style="text-align:left; margin: 0 auto 1.25rem;">
-        <input type="hidden" name="form" value="subscribe" />
-        <p class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off" /></label></p>
-        <label for="sub-name">Name</label>
-        <input id="sub-name" name="name" type="text" required autocomplete="given-name" placeholder="Name" />
-        <label for="sub-surname">Surname</label>
-        <input id="sub-surname" name="surname" type="text" required autocomplete="family-name" placeholder="Surname" />
-        <label for="sub-email">Email</label>
-        <input id="sub-email" name="email" type="email" required autocomplete="email" placeholder="Your email" />
-        <button class="btn btn-primary" type="submit">Sign up</button>
-      </form>
+      <div class="signup-panel signup-panel--page">
+        <div class="ml-embedded" data-form="SGrMnB"></div>
+      </div>
+      <p class="privacy-link">You'll get one email asking you to confirm. Unsubscribe any time.</p>
       <p class="privacy-link">We respect your <a href="/privacy/">privacy</a>.</p>
       <div class="social-row">
         <a href="https://www.facebook.com/ipdwatts" rel="noopener noreferrer" target="_blank">Facebook</a>
