@@ -973,4 +973,10 @@ footer {
   margin: 0 auto 1.25rem;
   text-align: left;
 }
-.hero-subscribe { margin: 0.9rem 0 1.1rem; }
+/* Subscribe button 2cm below the header logo (logo: 1.15rem top padding + 36px tall) */
+.hero-top-subscribe {
+  position: absolute;
+  top: calc(1.15rem + 36px + 2cm);
+  left: 6vw;
+  z-index: 5;
+}
