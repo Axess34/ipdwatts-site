@@ -980,3 +980,5 @@ footer {
   left: 6vw;
   z-index: 5;
 }
+/* Keep hero content clear of the Subscribe button (button top + ~3rem button + gap) */
+.hero.hero--with-subscribe { padding-top: calc(1.15rem + 36px + 2cm + 5rem); }
