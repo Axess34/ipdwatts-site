@@ -987,3 +987,20 @@ footer {
 }
 /* Keep hero content clear of the Subscribe button (button top + ~3rem button + gap) */
 .hero.hero--with-subscribe { padding-top: calc(1.15rem + 36px + 2cm + 5rem); }
+
+/* 2026-12-10 BookLife logo, top right of the homepage, same width and line as the Subscribe button */
+.hero-top-subscribe { width: 8rem; }
+.hero-top-booklife {
+  position: absolute;
+  top: calc(1.15rem + 36px + 2cm);
+  right: 6vw;
+  z-index: 5;
+  display: block;
+  width: 8rem;
+  padding: 0.3rem 0.55rem;
+  background: #fff;
+  border-radius: 2px;
+  transition: transform 0.25s ease;
+}
+.hero-top-booklife:hover { transform: translateY(-2px); }
+.hero-top-booklife img { display: block; width: 100%; height: auto; }
